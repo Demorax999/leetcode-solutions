@@ -1,3 +1,77 @@
 # LeetCode Solutions
 
-Python practice examples, explanations, and reproducible tests. AI-generated contributions are explicitly identified; they are not a claim of independently solved or accepted LeetCode submissions.
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
+![Testing](https://img.shields.io/badge/Tests-unittest-2ea44f)
+![AI-assisted](https://img.shields.io/badge/Contributions-AI--assisted-5b5bd6)
+
+A topic-organized collection of Python interview-practice examples, with
+approach notes, complexity analysis, and reproducible tests. Learn the
+underlying patterns and revisit difficult edge cases.
+
+The examples are AI-assisted educational contributions, not a claim that
+the repository owner personally solved or submitted them. Personal study notes live in
+[logs/study.md](logs/study.md). Automated verification runs are separate
+in [logs/verification.md](logs/verification.md).
+
+## Progress tracker
+
+Number of distinct example solutions in this repository (not account solves).
+
+<!-- PROGRESS:START -->
+| Topic | Easy | Medium | Hard | Total |
+| :-- | --: | --: | --: | --: |
+| Arrays | 1 | 0 | 0 | 1 |
+| Sliding Window | 0 | 1 | 0 | 1 |
+| Intervals | 0 | 1 | 0 | 1 |
+| Dynamic Programming | 0 | 1 | 0 | 1 |
+| Two Pointers | 0 | 0 | 1 | 1 |
+| Graphs | 0 | 0 | 0 | 0 |
+| Trees | 0 | 0 | 0 | 0 |
+| Binary Search | 0 | 0 | 0 | 0 |
+| Backtracking | 0 | 0 | 0 | 0 |
+| Linked Lists | 0 | 0 | 0 | 0 |
+| Heaps | 0 | 0 | 0 | 0 |
+| Stacks | 1 | 0 | 0 | 1 |
+| **Total** | 2 | 3 | 1 | **6** |
+<!-- PROGRESS:END -->
+
+## Start here
+
+| # | Problem | Difficulty | Pattern |
+| --: | :-- | :-- | :-- |
+| 1 | [Two Sum](solutions/arrays/p0001_two_sum.py) | Easy | Hash map |
+| 3 | [Longest Substring Without Repeating Characters](solutions/sliding_window/p0003_longest_substring.py) | Medium | Sliding window |
+| 20 | [Valid Parentheses](solutions/stacks/p0020_valid_parentheses.py) | Easy | Stack |
+| 42 | [Trapping Rain Water](solutions/two_pointers/p0042_trapping_rain_water.py) | Hard | Two pointers |
+| 56 | [Merge Intervals](solutions/intervals/p0056_merge_intervals.py) | Medium | Sort and scan |
+| 322 | [Coin Change](solutions/dynamic_programming/p0322_coin_change.py) | Medium | Bottom-up DP |
+
+## Development
+
+Requires Python 3.12 (no third-party Python packages).
+
+```bash
+python -m unittest discover -s tests -v
+python daily_updater.py
+```
+
+The updater reruns the tests and only records successful verification. It
+discovers solution metadata and updates the table between the progress
+markers. It keeps one record per day in Mumbai time, and rerunning against
+the same snapshot on that day makes no change.
+
+## Adding a solution
+
+1. Pick the topic and name it e.g. `p0200_number_of_islands.py`.
+2. Start the module docstring with `200. Number of Islands — Medium`
+   and include your approach and complexity.
+3. Add unit tests, run them, and record your genuine learning in the study log.
+4. Commit your own changes. AI-assisted additions are labelled separately.
+
+## Daily practice collection
+
+Sam adds an original solution to an existing LeetCode problem, with
+complexity analysis and local tests. Each AI-assisted contribution is
+explicitly labelled. No LeetCode submissions are made, and test success
+is not a claim of LeetCode acceptance. The automated updater is optional
+for refreshing local inventory and verification records.
