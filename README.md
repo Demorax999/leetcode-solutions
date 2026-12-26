@@ -27,12 +27,12 @@ Number of distinct example solutions in this repository (not account solves).
 | Two Pointers | 0 | 0 | 1 | 1 |
 | Graphs | 0 | 0 | 0 | 0 |
 | Trees | 0 | 0 | 0 | 0 |
-| Binary Search | 0 | 0 | 0 | 0 |
+| Binary Search | 1 | 0 | 0 | 1 |
 | Backtracking | 0 | 0 | 0 | 0 |
 | Linked Lists | 0 | 0 | 0 | 0 |
 | Heaps | 0 | 0 | 0 | 0 |
 | Stacks | 1 | 0 | 0 | 1 |
-| **Total** | 2 | 3 | 1 | **6** |
+| **Total** | 3 | 3 | 1 | **7** |
 <!-- PROGRESS:END -->
 
 ## Start here
@@ -45,6 +45,7 @@ Number of distinct example solutions in this repository (not account solves).
 | 42 | [Trapping Rain Water](solutions/two_pointers/p0042_trapping_rain_water.py) | Hard | Two pointers |
 | 56 | [Merge Intervals](solutions/intervals/p0056_merge_intervals.py) | Medium | Sort and scan |
 | 322 | [Coin Change](solutions/dynamic_programming/p0322_coin_change.py) | Medium | Bottom-up DP |
+| [704](https://leetcode.com/problems/binary-search/) | [Binary Search](solutions/binary_search/p0704_binary_search.py) | Easy | Halve the search range |
 
 ## Development
 
