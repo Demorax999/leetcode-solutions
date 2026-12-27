@@ -26,13 +26,13 @@ Number of distinct example solutions in this repository (not account solves).
 | Dynamic Programming | 0 | 1 | 0 | 1 |
 | Two Pointers | 0 | 0 | 1 | 1 |
 | Graphs | 0 | 0 | 0 | 0 |
-| Trees | 0 | 0 | 0 | 0 |
+| Trees | 1 | 0 | 0 | 1 |
 | Binary Search | 1 | 0 | 0 | 1 |
 | Backtracking | 0 | 0 | 0 | 0 |
 | Linked Lists | 0 | 0 | 0 | 0 |
 | Heaps | 0 | 0 | 0 | 0 |
 | Stacks | 1 | 0 | 0 | 1 |
-| **Total** | 3 | 3 | 1 | **7** |
+| **Total** | 4 | 3 | 1 | **8** |
 <!-- PROGRESS:END -->
 
 ## Start here
@@ -44,6 +44,7 @@ Number of distinct example solutions in this repository (not account solves).
 | 20 | [Valid Parentheses](solutions/stacks/p0020_valid_parentheses.py) | Easy | Stack |
 | 42 | [Trapping Rain Water](solutions/two_pointers/p0042_trapping_rain_water.py) | Hard | Two pointers |
 | 56 | [Merge Intervals](solutions/intervals/p0056_merge_intervals.py) | Medium | Sort and scan |
+| [104](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Maximum Depth of Binary Tree](solutions/trees/p0104_maximum_depth_of_binary_tree.py) | Easy | Iterative depth-first search |
 | 322 | [Coin Change](solutions/dynamic_programming/p0322_coin_change.py) | Medium | Bottom-up DP |
 | [704](https://leetcode.com/problems/binary-search/) | [Binary Search](solutions/binary_search/p0704_binary_search.py) | Easy | Halve the search range |
 
