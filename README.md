@@ -29,10 +29,10 @@ Number of distinct example solutions in this repository (not account solves).
 | Trees | 1 | 0 | 0 | 1 |
 | Binary Search | 1 | 0 | 0 | 1 |
 | Backtracking | 0 | 0 | 0 | 0 |
-| Linked Lists | 0 | 0 | 0 | 0 |
+| Linked Lists | 1 | 0 | 0 | 1 |
 | Heaps | 0 | 0 | 0 | 0 |
 | Stacks | 1 | 0 | 0 | 1 |
-| **Total** | 4 | 3 | 1 | **8** |
+| **Total** | 5 | 3 | 1 | **9** |
 <!-- PROGRESS:END -->
 
 ## Start here
@@ -45,6 +45,7 @@ Number of distinct example solutions in this repository (not account solves).
 | 42 | [Trapping Rain Water](solutions/two_pointers/p0042_trapping_rain_water.py) | Hard | Two pointers |
 | 56 | [Merge Intervals](solutions/intervals/p0056_merge_intervals.py) | Medium | Sort and scan |
 | [104](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Maximum Depth of Binary Tree](solutions/trees/p0104_maximum_depth_of_binary_tree.py) | Easy | Iterative depth-first search |
+| [206](https://leetcode.com/problems/reverse-linked-list/) | [Reverse Linked List](solutions/linked_lists/p0206_reverse_linked_list.py) | Easy | Iterative pointer reversal |
 | 322 | [Coin Change](solutions/dynamic_programming/p0322_coin_change.py) | Medium | Bottom-up DP |
 | [704](https://leetcode.com/problems/binary-search/) | [Binary Search](solutions/binary_search/p0704_binary_search.py) | Easy | Halve the search range |
 
