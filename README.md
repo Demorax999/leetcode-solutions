@@ -28,11 +28,11 @@ Number of distinct example solutions in this repository (not account solves).
 | Graphs | 0 | 1 | 0 | 1 |
 | Trees | 1 | 0 | 0 | 1 |
 | Binary Search | 1 | 0 | 0 | 1 |
-| Backtracking | 0 | 0 | 0 | 0 |
+| Backtracking | 0 | 1 | 0 | 1 |
 | Linked Lists | 1 | 0 | 0 | 1 |
 | Heaps | 0 | 0 | 0 | 0 |
 | Stacks | 1 | 0 | 0 | 1 |
-| **Total** | 5 | 4 | 1 | **10** |
+| **Total** | 5 | 5 | 1 | **11** |
 <!-- PROGRESS:END -->
 
 ## Start here
@@ -44,6 +44,7 @@ Number of distinct example solutions in this repository (not account solves).
 | 20 | [Valid Parentheses](solutions/stacks/p0020_valid_parentheses.py) | Easy | Stack |
 | 42 | [Trapping Rain Water](solutions/two_pointers/p0042_trapping_rain_water.py) | Hard | Two pointers |
 | 56 | [Merge Intervals](solutions/intervals/p0056_merge_intervals.py) | Medium | Sort and scan |
+| [78](https://leetcode.com/problems/subsets/) | [Subsets](solutions/backtracking/p0078_subsets.py) | Medium | Backtracking |
 | [104](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Maximum Depth of Binary Tree](solutions/trees/p0104_maximum_depth_of_binary_tree.py) | Easy | Iterative depth-first search |
 | [200](https://leetcode.com/problems/number-of-islands/) | [Number of Islands](solutions/graphs/p0200_number_of_islands.py) | Medium | Breadth-first graph traversal |
 | [206](https://leetcode.com/problems/reverse-linked-list/) | [Reverse Linked List](solutions/linked_lists/p0206_reverse_linked_list.py) | Easy | Iterative pointer reversal |
