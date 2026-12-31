@@ -30,9 +30,9 @@ Number of distinct example solutions in this repository (not account solves).
 | Binary Search | 1 | 0 | 0 | 1 |
 | Backtracking | 0 | 1 | 0 | 1 |
 | Linked Lists | 1 | 0 | 0 | 1 |
-| Heaps | 0 | 0 | 0 | 0 |
+| Heaps | 1 | 0 | 0 | 1 |
 | Stacks | 1 | 0 | 0 | 1 |
-| **Total** | 5 | 5 | 1 | **11** |
+| **Total** | 6 | 5 | 1 | **12** |
 <!-- PROGRESS:END -->
 
 ## Start here
@@ -49,6 +49,7 @@ Number of distinct example solutions in this repository (not account solves).
 | [200](https://leetcode.com/problems/number-of-islands/) | [Number of Islands](solutions/graphs/p0200_number_of_islands.py) | Medium | Breadth-first graph traversal |
 | [206](https://leetcode.com/problems/reverse-linked-list/) | [Reverse Linked List](solutions/linked_lists/p0206_reverse_linked_list.py) | Easy | Iterative pointer reversal |
 | 322 | [Coin Change](solutions/dynamic_programming/p0322_coin_change.py) | Medium | Bottom-up DP |
+| [703](https://leetcode.com/problems/kth-largest-element-in-a-stream/) | [Kth Largest Element in a Stream](solutions/heaps/p0703_kth_largest_element_in_a_stream.py) | Easy | Bounded min-heap |
 | [704](https://leetcode.com/problems/binary-search/) | [Binary Search](solutions/binary_search/p0704_binary_search.py) | Easy | Halve the search range |
 
 ## Development
