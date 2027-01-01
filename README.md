@@ -23,7 +23,7 @@ Number of distinct example solutions in this repository (not account solves).
 | Arrays | 1 | 0 | 0 | 1 |
 | Sliding Window | 0 | 1 | 0 | 1 |
 | Intervals | 0 | 1 | 0 | 1 |
-| Dynamic Programming | 0 | 1 | 0 | 1 |
+| Dynamic Programming | 0 | 2 | 0 | 2 |
 | Two Pointers | 0 | 0 | 1 | 1 |
 | Graphs | 0 | 1 | 0 | 1 |
 | Trees | 1 | 0 | 0 | 1 |
@@ -32,7 +32,7 @@ Number of distinct example solutions in this repository (not account solves).
 | Linked Lists | 1 | 0 | 0 | 1 |
 | Heaps | 1 | 0 | 0 | 1 |
 | Stacks | 1 | 0 | 0 | 1 |
-| **Total** | 6 | 5 | 1 | **12** |
+| **Total** | 6 | 6 | 1 | **13** |
 <!-- PROGRESS:END -->
 
 ## Start here
@@ -46,6 +46,7 @@ Number of distinct example solutions in this repository (not account solves).
 | 56 | [Merge Intervals](solutions/intervals/p0056_merge_intervals.py) | Medium | Sort and scan |
 | [78](https://leetcode.com/problems/subsets/) | [Subsets](solutions/backtracking/p0078_subsets.py) | Medium | Backtracking |
 | [104](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Maximum Depth of Binary Tree](solutions/trees/p0104_maximum_depth_of_binary_tree.py) | Easy | Iterative depth-first search |
+| [198](https://leetcode.com/problems/house-robber/) | [House Robber](solutions/dynamic_programming/p0198_house_robber.py) | Medium | Rolling dynamic programming |
 | [200](https://leetcode.com/problems/number-of-islands/) | [Number of Islands](solutions/graphs/p0200_number_of_islands.py) | Medium | Breadth-first graph traversal |
 | [206](https://leetcode.com/problems/reverse-linked-list/) | [Reverse Linked List](solutions/linked_lists/p0206_reverse_linked_list.py) | Easy | Iterative pointer reversal |
 | 322 | [Coin Change](solutions/dynamic_programming/p0322_coin_change.py) | Medium | Bottom-up DP |
