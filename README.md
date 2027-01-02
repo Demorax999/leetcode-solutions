@@ -20,7 +20,7 @@ Number of distinct example solutions in this repository (not account solves).
 <!-- PROGRESS:START -->
 | Topic | Easy | Medium | Hard | Total |
 | :-- | --: | --: | --: | --: |
-| Arrays | 1 | 0 | 0 | 1 |
+| Arrays | 1 | 1 | 0 | 2 |
 | Sliding Window | 0 | 1 | 0 | 1 |
 | Intervals | 0 | 1 | 0 | 1 |
 | Dynamic Programming | 0 | 2 | 0 | 2 |
@@ -32,7 +32,7 @@ Number of distinct example solutions in this repository (not account solves).
 | Linked Lists | 1 | 0 | 0 | 1 |
 | Heaps | 1 | 0 | 0 | 1 |
 | Stacks | 1 | 0 | 0 | 1 |
-| **Total** | 6 | 6 | 1 | **13** |
+| **Total** | 6 | 7 | 1 | **14** |
 <!-- PROGRESS:END -->
 
 ## Start here
@@ -43,6 +43,7 @@ Number of distinct example solutions in this repository (not account solves).
 | 3 | [Longest Substring Without Repeating Characters](solutions/sliding_window/p0003_longest_substring.py) | Medium | Sliding window |
 | 20 | [Valid Parentheses](solutions/stacks/p0020_valid_parentheses.py) | Easy | Stack |
 | 42 | [Trapping Rain Water](solutions/two_pointers/p0042_trapping_rain_water.py) | Hard | Two pointers |
+| [49](https://leetcode.com/problems/group-anagrams/) | [Group Anagrams](solutions/arrays/p0049_group_anagrams.py) | Medium | Character counts and hash map |
 | 56 | [Merge Intervals](solutions/intervals/p0056_merge_intervals.py) | Medium | Sort and scan |
 | [78](https://leetcode.com/problems/subsets/) | [Subsets](solutions/backtracking/p0078_subsets.py) | Medium | Backtracking |
 | [104](https://leetcode.com/problems/maximum-depth-of-binary-tree/) | [Maximum Depth of Binary Tree](solutions/trees/p0104_maximum_depth_of_binary_tree.py) | Easy | Iterative depth-first search |
